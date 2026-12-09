@@ -1,0 +1,147 @@
+<!-- Generado con ayuda de Gemini, revisado por Joseph Balbin [código] -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudiantes · Conecta Empleo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Conecta Empleo</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="pantalla1.html" class="active" aria-current="page">Estudiantes</a></li>
+          <li><a href="pantalla2.html">Profesionales</a></li>
+          <li><a href="pantalla3.html">Accesible</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">Hola, Camila · Egresada de Administración</p>
+      <h1>Tu camino hacia tu primer empleo</h1>
+      <form id="form-busqueda" class="search-bar">
+        <label for="input-busqueda" class="sr-only">Buscar ofertas o capacitaciones</label>
+        <input id="input-busqueda" type="search" placeholder="Busca prácticas, empleos junior o cursos...">
+        <button type="submit" class="btn btn-primary">Buscar</button>
+      </form>
+      <div id="msg-busqueda" class="feedback" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section class="grid-60-40" aria-label="Tu ruta y perfil">
+      <div>
+        <article id="card-ruta" class="card">
+          <div class="card-header">
+            <h2 id="titulo-ruta">Ruta: Analista de datos junior</h2>
+            <span class="chip">★ Sugerido por IA (simulado)</span>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="progress-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" aria-label="Avance de la ruta">
+              <div class="progress-fill" style="width: 40%;"></div>
+            </div>
+            <p class="meta"><strong>40 %</strong> · 2 de 5 competencias</p>
+          </div>
+
+          <p><strong>Siguiente paso recomendado:</strong> aprender Power BI.</p>
+
+          <ul class="chip-list" aria-label="Competencias de la ruta">
+            <li class="chip chip-done">✓ Excel</li>
+            <li class="chip chip-done">✓ SQL básico</li>
+            <li class="chip">○ Power BI</li>
+            <li class="chip">○ Estadística</li>
+            <li class="chip">○ Inglés técnico</li>
+          </ul>
+
+          <div class="btn-group">
+            <button type="button" id="btn-por-que-ruta" class="btn btn-secondary">¿Por qué me lo recomiendan?</button>
+            <button type="button" id="btn-no-interesa" class="btn btn-secondary">No me interesa</button>
+            <button type="button" id="btn-editar-metas" class="btn btn-secondary">Editar mis metas</button>
+          </div>
+
+          <div id="info-por-que-ruta" class="feedback" role="status" aria-live="polite" hidden></div>
+
+          <div id="panel-metas" class="subpanel" hidden>
+            <label for="select-meta">Elige tu meta laboral:</label>
+            <select id="select-meta">
+              <option value="Ruta: Analista de datos junior">Analista de datos junior</option>
+              <option value="Ruta: Asistente de finanzas">Asistente de finanzas</option>
+              <option value="Ruta: Analista de marketing digital">Analista de marketing digital</option>
+            </select>
+            <button type="button" id="btn-guardar-meta" class="btn btn-primary">Guardar meta</button>
+          </div>
+        </article>
+
+        <div id="msg-ruta-ocultada" class="feedback" role="status" aria-live="polite" hidden>
+          Recomendación ocultada. Ajustaremos tus próximas sugerencias.
+        </div>
+      </div>
+
+      <article class="card">
+        <h2>Tu perfil</h2>
+        <div class="progress-wrap">
+          <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Avance del perfil">
+            <div class="progress-fill" style="width: 85%;"></div>
+          </div>
+          <p class="meta"><strong>85 %</strong> completado</p>
+        </div>
+        <p>Autocompletamos tus datos para que no los escribas otra vez.</p>
+        <button type="button" id="btn-completar-perfil" class="btn btn-primary btn-full">Completar mi perfil</button>
+        <div id="msg-perfil" class="feedback" role="status" aria-live="polite" hidden></div>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-guardados">
+      <div class="section-head">
+        <h2 id="titulo-guardados">Guardados</h2>
+        <label class="checkbox-label">
+          <input type="checkbox" id="chk-recordatorio" checked>
+          Recordarme 2 días antes del cierre
+        </label>
+      </div>
+
+      <div id="msg-guardados" class="feedback" role="status" aria-live="polite" hidden></div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="chip chip-alert">⚠ Cierra en 2 días</span>
+          <h3>Practicante de BI</h3>
+          <p class="meta">Banco del Sur</p>
+          <div class="btn-group">
+            <button type="button" class="btn btn-primary btn-postular-p1" data-oferta="Practicante de BI">Postular</button>
+            <button type="button" class="btn btn-secondary btn-guardar" data-guardado="no">Guardar/Quitar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="chip">○ Cierra en 9 días</span>
+          <h3>Analista de Operaciones Jr.</h3>
+          <p class="meta">Logística Andina</p>
+          <div class="btn-group">
+            <button type="button" class="btn btn-primary btn-postular-p1" data-oferta="Analista de Operaciones Jr.">Postular</button>
+            <button type="button" class="btn btn-secondary btn-guardar" data-guardado="no">Guardar/Quitar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="chip">○ Cierra en 15 días</span>
+          <h3>Asistente Comercial</h3>
+          <p class="meta">Grupo Pacífico</p>
+          <div class="btn-group">
+            <button type="button" class="btn btn-primary btn-postular-p1" data-oferta="Asistente Comercial">Postular</button>
+            <button type="button" class="btn btn-secondary btn-guardar" data-guardado="no">Guardar/Quitar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
